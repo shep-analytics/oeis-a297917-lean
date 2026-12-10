@@ -1,0 +1,18 @@
+name = "oeisa297917"
+version = "0.1.0"
+keywords = ["math", "combinatorics", "oeis"]
+defaultTargets = ["OEISA297917"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[lean_lib]]
+name = "OEISA297917"
+srcDir = "."
+roots = ["Proof"]
